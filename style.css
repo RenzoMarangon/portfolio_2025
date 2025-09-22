@@ -1,0 +1,142 @@
+:root{
+  --panel-bg: #111113;
+  --scroll-thumb: #2a2a2f;
+  --scroll-thumb-hover: #3a3a41;
+  --header-h: 85px;
+}
+
+html { 
+    scroll-behavior: smooth !important; 
+}
+
+
+/*#estudios { scroll-margin-top: 72px; } deja un espacio al scrollear*/
+
+#info { scroll-behavior: smooth; }
+#info section { scroll-margin-top: 80px; }
+
+body{
+    background-color: #000 !important;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.bg-gray-1{
+    background-color: #111113 !important;
+
+}
+
+.rounded-full{
+  border-radius: 100%; 
+}
+
+.fit-content{
+  width: fit-content !important;
+}
+
+
+
+.text-blue-effect {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-cian
+{
+    color:#20A9BF;
+}
+
+
+
+.img-cover{ width:100%; height: 100%; object-fit:cover; display:block; }
+
+@media (min-width: 768px)  /* md */ 
+{
+
+
+    .zoom-effect{
+        animation: .5s ease-in-out;
+        cursor: pointer;
+    }
+
+    .zoom-effect .texto{
+        opacity: 0;
+        color: transparent;
+        transition: all .25s ease;
+    }
+
+    .zoom-effect:hover .texto{
+        color: white !important;
+        background: #0008;      
+        opacity: 1;
+        transform: scale(1.035);
+    }
+
+    .zoom-effect img{
+        transition: transform .25s ease, filter .25s ease;
+        will-change: transform;
+    }
+
+    .zoom-effect:hover img{
+        transform: scale(1.035);
+        filter: brightness(1.02);
+    }
+
+}
+
+
+
+
+/* Por defecto (mobile): sin alto fijo y sin scroll forzado */
+.proyectos-panel{
+  overflow: visible;
+}
+
+/* A PARTIR DE md: panel con alto dinámico y scroll vertical */
+@media (min-width: 768px){
+  .proyectos-panel{
+    /* ocupa toda la pantalla hasta el final, restando la navbar y un pequeño margen (24px) */
+    max-height: calc(100vh - var(--header-h) - 24px);
+    overflow-y: auto;
+    overflow-x: hidden !important;   /* quita el scroll horizontal */
+  }
+
+  /* Scrollbar (Chrome/Edge/Safari) */
+  .proyectos-panel::-webkit-scrollbar{
+    width: 10px;
+    height: 10px; /* por si aparece horizontal en algún caso */
+  }
+  .proyectos-panel::-webkit-scrollbar-track{
+    background: var(--panel-bg);
+    border-radius: 999px;
+  }
+  .proyectos-panel::-webkit-scrollbar-thumb{
+    background: var(--scroll-thumb);
+    border-radius: 999px;
+    border: 2px solid var(--panel-bg); 
+  }
+  .proyectos-panel::-webkit-scrollbar-thumb:hover{
+    background: var(--scroll-thumb-hover);
+  }
+
+  /* Scrollbar (Firefox) */
+  .proyectos-panel{
+    scrollbar-width: thin;
+    scrollbar-color: var(--scroll-thumb) var(--panel-bg);
+  }
+}
+
+/* Evita desbordes que generen scroll-x por elementos internos */
+.proyectos-panel .row{
+  min-width: 0;
+}
+.proyectos-panel img{
+  display:block; /* quita espacios fantasmas */
+  max-width:100%;
+}

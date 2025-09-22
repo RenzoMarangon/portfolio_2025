@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porfolio | Renzo Marangon</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="container px-4 px-md-5 text-white">
+        
+        <header class="row g-4 justify-content-between py-4 ">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-transparent">
+
+                <div class="container-fluid d-flex ">
+
+                    <a class="navbar-brand text-blue-effect" href="#">Portfolio | Programacion III | UTN</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                    <ul class="navbar-nav mb-2 mb-lg-0 ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#proyectos">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#habilidades">Habilidades</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#experiencia">Experiencia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#estudios">Estudios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+
+
+                    </ul>
+
+                    </div>
+                </div>
+            </nav>
+        </header>
+    
+    <main  class="row g-4 justify-content-between px-2">
+
+        <section  class="col-12 col-lg-3 p-3 h-100 rounded border border-primary border-opacity-10 bg-gray-1">
+            <div class="d-flex flex-column align-items-center">
+                <img src="./img/profile.jpg" class="img-fluid col-9 col-lg-12 align-self-center rounded border border-primary border-opacity-25 mb-3" alt="Renzo Marangon">
+                <h2 class="fs-3 mt-3 fw-normal">Renzo Marangon</h2>
+                <hr class="border-1 border-primary border-opacity-25 w-50 m-2">
+                <h4 class="text-cian fw-light">Backend developer</h4>
+            </div>
+
+                <hr class="border-1 border-primary border-opacity-50">
+
+            
+            <div class="my-4">
+                <p>Estudiante de la carrera de Tecnicatura Universitaria en Programacion en <i>Universidad Tecnologica Nacional - FRGP</i></p>
+                <p>En mis tiempos libres enseño a estudiantes norkoreanos como hackear la NASA con VisualBasic.</p>
+            </div>
+
+                <hr class="border-1 border-primary border-opacity-50">
+
+            <div class="row align-items-center justify-content-evenly">
+
+                <button type="button" class="btn border-0 col-2" data-bs-container="body" data-bs-toggle="popover" data-bs-placement="bottom" data-bs-content="GitHub" data-bs-trigger="hover">
+                    <a href="https://github.com/RenzoMarangon">
+                        <img class="img-fluid" src="./img/github-icon-2.svg" alt="Github">
+                    </a>
+                </button>
+                
+
+                <button type="button" class="btn border-0 col-2" data-bs-container="body" data-bs-toggle="popover" data-bs-placement="bottom" data-bs-content="LinkedIn" data-bs-trigger="hover">
+                    <a class="" href="https://www.linkedin.com/in/renzomarangon/">
+                        <img class="img-fluid" src="./img/linkedin-icon.svg" alt="LinkedIn">
+                    </a>
+                </button>
+            </div>
+        </section>
+
+        <div id="info"
+            class="col-12 col-lg-9 d-flex p-3 flex-column gap-4 overflow-auto proyectos-panel position-relative"
+            data-bs-spy="scroll"
+            data-bs-target="#navbarSupportedContent"
+            data-bs-root-margin="0px 0px -40%"
+            tabindex="0">
+
+
+            <section id="proyectos" class=" row g-3 px-3 pb-4 pt-1 rounded border border-primary border-opacity-10 bg-gray-1">
+
+
+                <div class="col-12 mt-2 mb-4">
+                    <h3 class="border-bottom border-1 border-primary border-opacity-25 d-inline-block pb-1 fs-4">Proyectos</h3>
+                </div>
+                
+
+                <div class="row row-cols-1 row-cols-md-2 gx-3">
+                    <div class="col-12 col-md-6 mb-3">
+                        <div class="rounded overflow-hidden position-relative ratio ratio-16x9 zoom-effect ">
+                            <a href="#" class="">
+                                <img class="img-cover" src="./img/bnbuddy.png" alt="BnBuddy">
+                            </a>
+
+                            <div class="texto position-absolute top-0 p-3 h-100 w-100 d-flex flex-column justify-content-end ">
+                                <h5 class="mb-1">BnBuddy</h5>
+                                <p class="mb-0">Guías digitales de turismo para tus huéspedes</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <div class="rounded overflow-hidden position-relative ratio ratio-16x9 zoom-effect">
+                            <a href="#">
+                                <img class="img-cover"  src="./img/naval-electric.jpg" alt="Naval Electric">
+                            </a>
+
+                            <div class="texto position-absolute top-0 p-3 h-100 w-100 d-flex flex-column justify-content-end ">
+                                <h5>Naval Electric</h5>
+                                <p>Expertos en instalaciones eléctrico-navales</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <div class="rounded overflow-hidden position-relative ratio ratio-16x9 zoom-effect">
+
+                            <a href="#">
+                                <img class="img-cover"  src="./img/cryptojuegos.jpg" alt="CryptoJuegos">
+                            </a>
+
+                            <div class="texto position-absolute top-0 p-3 h-100 w-100 d-flex flex-column justify-content-end">
+                                <h5>CryptoJuegos</h5>
+                                <p>Encontrá los mejores juegos para ganar criptomonedas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+
+            <section id="habilidades" class="row g-3 p-3 rounded border border-primary border-opacity-10 bg-gray-1">
+
+                <div class="col-12 mt-2 mb-4">
+                    <h3 class="border-bottom border-1 border-primary border-opacity-25 d-inline-block pb-1 fs-4">Habilidades</h3>
+                </div>
+                
+                <div class="row justify-content-center justify-content-md-between px-4 ">
+
+                    <div class="col-4 col-lg-2 ">
+                        <button type="button" class="btn border-0" data-bs-container="body" data-bs-toggle="popover" data-bs-placement="bottom" data-bs-content="C#" data-bs-trigger="hover">
+                            <img class="img-fluid" src="./img/csharp.png" alt="C#">
+                        </button>
+                    </div>
+
+                    <div class="col-4 col-lg-2">
+                        <button type="button" class="btn border-0" data-bs-container="body" data-bs-toggle="popover" data-bs-placement="bottom" data-bs-content="ASP.Net" data-bs-trigger="hover">
+                            <img class="img-fluid" src="./img/net.png" alt="ASP.Net">
+                        </button>
+                    </div>
+                    <div class="col-4 col-lg-2">
+                        <button type="button" class="btn border-0" data-bs-container="body" data-bs-toggle="popover" data-bs-placement="bottom" data-bs-content="SQL Server" data-bs-trigger="hover">
+                            <img class="img-fluid" src="./img/sql.png" alt="SQL Server">
+                        </button>
+                    </div>
+                    <div class="col-4 col-lg-2">
+                        <button type="button" class="btn border-0 " data-bs-container="body" data-bs-toggle="popover" data-bs-placement="bottom" data-bs-content="Javascript" data-bs-trigger="hover">
+                            <img class="img-fluid" src="./img/js.png" alt="Javascript">
+                        </button>
+                    </div>
+
+                    <div class="col-4 col-lg-2">
+                        <button type="button" class="btn border-0" data-bs-container="body" data-bs-toggle="popover" data-bs-placement="bottom" data-bs-content="Git" data-bs-trigger="hover">
+                            <img class="img-fluid" src="./img/git.png" alt="Git">
+                        </button>
+                    </div>   
+                    <div class="col-4 col-lg-2">
+                        <button type="button" class="btn border-0" data-bs-container="body" data-bs-toggle="popover" data-bs-placement="bottom" data-bs-content="Bootstrap" data-bs-trigger="hover">
+                            <img class="img-fluid" src="./img/Bootstrap.png" alt="Bootstrap">
+                        </button>
+                    </div>             
+                </div>
+            </section>
+
+            <section id="experiencia" class="row g-3 p-3 rounded border border-primary border-opacity-10 bg-gray-1">
+                
+                <div class="col-12 my-2">
+                    <h3 class="border-bottom border-1 border-primary border-opacity-25 d-inline-block pb-1 fs-4">Experiencia</h3>
+                </div>
+
+                <div class="w-100 d-flex justify-content-between">
+
+                    <div>
+                        <h4 class="fw-normal">Game Tester</h4>
+                        <h5 class="fw-light text-blue-effect">Blizzard</h5>
+                        <p class="text-white-50">Encargado de jugar jueguitos como Overwatch o World of Warcraft para descubrir y reportar bugs.</p>
+                    </div>
+                    <span>
+                        <p class="rounded-pill bg-black bg-opacity-25 py-1 px-2">2023 - Presente</p>
+                    </span>
+                </div>
+
+                <hr class="border-1 border-primary border-opacity-25 w-50 m-2 m-auto">
+
+                <div class="w-100 d-flex justify-content-between">
+                    <div class="w-75">
+                        <h4 class="fw-normal mb-1">Ingeniero Aeroespacial</h4>
+                        <h5 class="fw-light text-blue-effect mb-2">SpaceX</h5>
+                        <p class="text-white-50">Encargado de soldar cables con las placas y tocar botones para crear cohetes que viajan al infinito y mas allá</p>
+                    </div>
+                    <span class="">
+                        <p class="rounded-pill bg-black bg-opacity-25 py-1 px-2">
+                            2019 - 2023
+                        </p>
+                    </span>
+                </div>
+                <hr class="border-1 border-primary border-opacity-25 w-50 m-2 m-auto">
+
+                <div class="w-100 d-flex justify-content-between">
+                    <div class="w-75">
+                        <h4 class="fw-normal">Tester de productos comestibles</h4>
+                        <h5 class="fw-light text-blue-effect">FelFort</h5>
+                        <p class="text-white-50">Encargado de probar y disgustar nuevos productos de la marca FelFort</p>
+                    </div>
+                    <span>
+                        <p class="rounded-pill bg-black bg-opacity-25 py-1 px-2">2014 - 2019</p>
+                    </span>
+                </div>
+
+            </section>
+
+            <section id="estudios" class="row g-3 p-3 rounded border border-primary border-opacity-10 bg-gray-1">
+                
+                <h3>Estudios</h3>
+
+                <div>
+                    <h4>Tecnico Universitario en Programación</h4>
+                    <h5>Universidad Tecnológica Nacional</h5>
+                    <span>2023 - Presente</span>
+                </div>
+
+                <div>
+                    <h4>Ingeniero Aeroespacial</h4>
+                    <h5>MIT - Instituto Tecnológico de Massachusetts</h5>
+                    <span>2018 - 2023</span>
+                </div>
+
+                <div>
+                    <h4>Técnico electromecánico </h4>
+                    <h5>EET N° 1 Escobar - Hipólito Bouchard </h5>
+                    <span>2007 - 2013</span>
+                </div>
+
+            </section>
+
+            <section id="contacto" class="row g-3 p-3 rounded border border-primary border-opacity-10 bg-gray-1">
+                <form action="">
+                    <input type="text">
+                    <input type="email">
+                    <textarea name="" id=""></textarea>
+                    <input type="submit" value="">
+
+                </form>
+            </section>
+        </div>
+    </main>
+
+    </div>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./index.js"></script>
+
+</body>
+</html>
