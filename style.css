@@ -56,7 +56,7 @@ a{
 
 .img-cover{ width:100%; height: 100%; object-fit:cover; display:block; }
 
-@media (min-width: 768px)  /* md */ 
+@media (min-width: 992px)  /* lg */ 
 {
 
 
@@ -99,7 +99,7 @@ a{
 }
 
 /* A PARTIR DE md: panel con alto dinámico y scroll vertical */
-@media (min-width: 768px){
+@media (min-width: 992px){
   .proyectos-panel{
     /* ocupa toda la pantalla hasta el final, restando la navbar y un pequeño margen (24px) */
     max-height: calc(100vh - var(--header-h) - 24px);

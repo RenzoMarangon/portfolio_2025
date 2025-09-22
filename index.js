@@ -1,5 +1,16 @@
-//Popovers bootstrap
+const form = document.getElementById('form-control');
 
+form.addEventListener('submit',(e)=>{
+  e.preventDefault();
+
+    const el = document.getElementById('liveToast');
+    const toast = bootstrap.Toast.getOrCreateInstance(el);
+    toast.show();
+    form.reset();
+
+})
+
+//Popovers bootstrap
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll('[data-bs-toggle="popover"]').forEach(el => {
     new bootstrap.Popover(el)
@@ -16,3 +27,14 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
+
+
+//Toast
+
+const toast = document.getElementById('formToastBtn')
+
+toast.addEventListener('click', () => {
+
+});
+
